@@ -1,0 +1,59 @@
+body{
+background-color: rgb(247, 238, 221);
+margin-left: 30px;
+font-style: italic;
+font-size: 20px;
+}
+h1{
+    font-style: normal;
+}
+.text {
+    position: relative; 
+    padding: 1px;
+    top: -20px;
+}
+.photo1 {
+    position: absolute;
+    top: 1px;
+    left: 750px;
+    width: 150px;
+}
+
+header {
+    background-color: azure;
+    text-align: center;
+    font-style: normal;
+    color:darksalmon;
+}
+.table {
+    position: relative;
+}
+.text2 {
+    position: absolute;
+    top: 150px;
+    left: 410px;
+}
+.photo2 {
+    position: absolute;
+    top: 145px;
+    left: 818px;
+}
+nav {
+    display: flex;
+   flex-wrap: wrap; 
+   gap: 30px;
+   padding: 10px 9px;
+     border: 2px solid rgb(116, 149, 187);
+     font-size: 20px;
+     font-style: normal;
+     background-color: rgb(162, 201, 194);
+     
+}
+nav a {
+text-decoration: none;
+color: black;
+}
+nav a:hover {
+    text-decoration: underline;
+    font-size: 110%;
+}
